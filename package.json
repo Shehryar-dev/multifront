@@ -3,11 +3,11 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev --hostname multikonnect.test --port 3000",
-    "dev:https": "node server-https.js",
+    "dev": "node init && next dev --hostname multikonnect.test --port 3000",
+    "dev:https": "node init && node server-https.js",
     "setup:https": "node scripts/setup-https.js",
-    "build": "next build",
-    "start": "next start",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint"
   },
   "dependencies": {
